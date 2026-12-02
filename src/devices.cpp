@@ -47,6 +47,7 @@ std::vector<DeviceStatus> PollAllDevices() {
                         }),
                         ctx.colls.end());
     PollGlorious(ctx);
+    PollKzzi(ctx);       // KZZI K75 on 3554:FA09 (feature report 0x06; it ignores the BY 0x4A battery query)
     PollAula(ctx);       // before Kysona, which shares the 3554 vendor id and would probe it first
     PollPmoWave75(ctx);  // 36B0:3002 PMOKEY WAVE 75 receiver, exact ids only
     PollDareu(ctx);
