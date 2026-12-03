@@ -102,7 +102,7 @@ GPLv3 的授权是永久且不可撤销的，上游仓库下线不影响本分�
 | 真无线耳机 | Galaxy Buds、AirPods、Jabra、JBL、漫步者（部分）、水月雨 |
 | 蓝牙设备 | 任何 Windows 能报电量的蓝牙外设 |
 | 手机 | 通过 Phone Link 连接的手机电量 |
-| 国产键鼠 | ATK/VXE、MCHOSE、Rapoo、Kysona、Pulsar、G-Wolves、Endgame、VAXEE、WLmouse、Finalmouse、AULA、SONiX、Redragon/Areson、Delux/Ajazz、Attack Shark、达尔优、雷柏、PMOKEY WAVE 75（WOBKEY）、KZZI K75 / K75 Pro（2.4G 3554:FA09 接收器 / USB 258A:00CF 充电）等 |
+| 国产键鼠 | ATK/VXE、MCHOSE、Rapoo、Kysona、Pulsar、G-Wolves、Endgame、VAXEE、WLmouse、Finalmouse、AULA、SONiX、Redragon/Areson、Delux/Ajazz、Attack Shark、达尔优、雷柏、PMOKEY WAVE 75（WOBKEY）、KZZI K75 / K75 Pro（可识别 USB 充电状态；屏幕电量未通过 HID 暴露）等 |
 
 完整型号清单见源码 `src/drivers/` 下各驱动的注释（每个文件头部都标注了协议出处）。
 
